@@ -8,6 +8,6 @@ Error 2:
 - sudo docker compose -f 'docker-compose.yml' up  -d
 - gets
 - error getting credentials - err: exit status 1, out: ``
-- solution: sudo dscl . append /Groups/staff GroupMembership plan2go
+- solution: sudo dscl . append /Groups/staff GroupMembership $(username)
 
 Then it is runnable.

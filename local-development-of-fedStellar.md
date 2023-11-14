@@ -9,3 +9,5 @@ Error 2:
 - gets
 - error getting credentials - err: exit status 1, out: ``
 - solution: sudo dscl . append /Groups/staff GroupMembership plan2go
+
+Then it is runnable.
